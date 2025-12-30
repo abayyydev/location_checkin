@@ -1,0 +1,27 @@
+name: location_checkin
+description: Aplikasi Absensi GPS Offline Online.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # KITA KUNCI VERSINYA BIAR TIDAK ERROR
+  sqflite: ^2.2.8
+  path: ^1.8.3
+  intl: ^0.18.1
+  local_auth: ^2.1.6        # Versi ini support AuthenticationOptions
+  geolocator: ^9.0.2        # Versi stabil
+  connectivity_plus: ^5.0.2 # Kita pakai versi 5 biar kodingan lebih simpel (bukan List)
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
